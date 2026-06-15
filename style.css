@@ -1,0 +1,153 @@
+:root {
+    /* Perpaduan warna yang lebih cerah, fun, dan playful mirip vibes pesta ultah */
+    --bg-gradient: linear-gradient(135deg, #e77cb7 0%, #fecfef 99%, #fecfef 100%); 
+    --card-bg: #ffffff;
+    --primary-color: #c73f91; /* Warna pink/merah ceria */
+    --accent-color: #f096d5;  /* Warna orange cerah */
+    --text-color: #2f3542;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', 'Segoe UI', Roboto, sans-serif; /* Font agak kasual */
+}
+
+body {
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 550px;
+    width: 100%;
+    background: var(--card-bg);
+    padding: 35px 25px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(255, 71, 87, 0.15);
+    text-align: center;
+    border: 4px solid var(--primary-color);
+    position: relative;
+}
+
+.badge {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+    transform: rotate(-2deg); /* Efek miring playful */
+}
+
+h1 {
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.name {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #57606f;
+    margin-bottom: 20px;
+    background: #f185c0;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+.wishes-box {
+    background: #f1f2f6;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: left;
+    margin-bottom: 25px;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.wishes-box p {
+    color: var(--text-color);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.highlight-text {
+    font-size: 1.05rem;
+}
+
+.funny-wishes {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border: 2px dashed var(--accent-color);
+}
+
+.funny-wishes ul {
+    margin-top: 8px;
+    padding-left: 20px;
+}
+
+.funny-wishes li {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.footer-note {
+    font-style: italic;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 0 !important;
+}
+
+.btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 6px 14px rgba(255, 71, 184, 0.4);
+    width: 100%;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+    background: #f48cd0;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.confetti {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px; /* Kotak-kotak kecil ala pesta */
+    animation: fire 0.8s ease-out infinite;
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes fire {
+    0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+    100% { transform: translate(var(--x), var(--y)) rotate(360deg); opacity: 0; }
+}
